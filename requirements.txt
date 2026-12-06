@@ -1,0 +1,43 @@
+# Les bibliothèques utilisé 
+
+# Noyau LangChain
+langchain==0.3.0
+langchain-community==0.3.0
+langchain-core==0.3.0
+langchain-text-splitters==0.3.0
+
+tiktoken==0.7.0
+
+# Parsing de documents (Baseline Open WebUI)
+pypdf==4.3.1
+docx2txt==0.8
+ftfy==6.2.0
+
+# Pour directoryloader 
+python-magic==0.4.27
+unstructured==0.15.13
+
+# Pour les embeddings 
+langchain-huggingface==0.1.0
+sentence-transformers==3.0.1
+
+# Pour le stockage des embeddings
+langchain-chroma==0.1.4
+chromadb==0.5.0
+posthog==3.5.0
+
+# Pour l'evaluation 
+ragas==0.2.1
+pandas==2.2.2
+datasets==2.21.0
+langchain-ollama==0.2.0
+langchain-openai==0.2.0
+pydantic==2.8.2
+urllib3<2.0.0
+evaluate==0.4.0 
+rank_bm25==0.2.2
+
+# Utilitaires
+pathlib==1.0.1
+typing-extensions==4.12.2
+
